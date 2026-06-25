@@ -1,0 +1,6 @@
+{
+  "name": "LoveRose",
+  "description": "Application de rencontres africaine et internationale avec messagerie par crédits, matching en temps réel et feed d'actualités.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+{
+  "short_name": "LoveRose",
+  "name": "LoveRose Dating — Rencontres",
+  "description": "Application de rencontres africaine et internationale moderne",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=192",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=512",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FFF0F2",
+  "theme_color": "#E11D48",
+  "display": "standalone",
+  "orientation": "portrait"
+}
